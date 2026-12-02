@@ -1,0 +1,12 @@
+{
+  "note": "Giảm số ảnh mô phỏng từ 200 xuống 100 để đánh giá ảnh hưởng của tỷ lệ dữ liệu thật và mô phỏng.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
